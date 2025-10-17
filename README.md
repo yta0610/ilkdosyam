@@ -1,0 +1,2 @@
+# ilkdosyam
+GitHub ilk dosyam 
